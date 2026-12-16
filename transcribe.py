@@ -90,7 +90,7 @@ def convert_videos_to_mp3():
 def transcribe_audio():
     mp3_files = glob.glob(os.path.join(AUDIO_FOLDER, "*.mp3"))
     if not mp3_files:
-        print(f"⚠️ No .mp3 files found in " + AUDIO_FOLDER)
+        print("⚠️ No .mp3 files found in " + AUDIO_FOLDER)
     for af in mp3_files:
         base = os.path.splitext(os.path.basename(af))[0]
         out_file = os.path.join(TRANSCRIPT_FOLDER, f"{base}.txt")
@@ -119,7 +119,7 @@ def summarize_transcript():
 
     transcript_files = glob.glob(os.path.join(TRANSCRIPT_FOLDER, "*.txt"))
     if not transcript_files:
-        print(f"⚠️ No transcripts found in " +
+        print("⚠️ No transcripts found in " +
               TRANSCRIPT_FOLDER + ", skipping summary.")
         return
 
