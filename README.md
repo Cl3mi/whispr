@@ -1,5 +1,7 @@
 # whispr
 
+[![CI](https://github.com/Cl3mi/whispr/actions/workflows/ci.yml/badge.svg)](https://github.com/Cl3mi/whispr/actions/workflows/ci.yml)
+
 **Transcribe → Summarize → Understand**  
 Whispr ist eine Dockerized Pipeline, die Videos automatisch in Text und Zusammenfassungen umwandelt.  
 Sie nutzt [OpenAI Whisper](https://github.com/openai/whisper) für die Transkription und LLMs (OpenAI / OpenRouter) für die Zusammenfassung.
